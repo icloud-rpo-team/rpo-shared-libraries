@@ -1,0 +1,18 @@
+# Angular dependencies
+shared-workspace/node_modules/
+
+# Angular build output
+shared-workspace/dist/
+
+# Angular cache
+shared-workspace/.angular/
+
+# Coverage
+shared-workspace/coverage/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
