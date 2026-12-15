@@ -1,11 +1,15 @@
 <aside class="sidebar">
-  <h3>SMA MENU</h3>
+  <h3>{{ appName }} MENU</h3>
 
   <nav>
-    <a href="#">Dashboard</a>
-    <a href="#">Vendors</a>
-    <a href="#">Inventory</a>
-    <a href="#">Logistics</a>
-    <a href="#">Reports</a>
+    <a
+      *ngFor="let item of menuItems"
+      href="javascript:void(0)"
+      [class.active]="activeItem === item.label"
+      (click)="selectMenu(item)"
+    >
+      <span *ngIf="item.icon">{{ item.icon }}</span>
+      {{ item.label }}
+    </a>
   </nav>
 </aside>

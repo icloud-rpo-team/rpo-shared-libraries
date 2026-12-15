@@ -1,5 +1,6 @@
 .sidebar {
   width: 230px;
+  min-width: 230px;
   min-height: calc(100vh - 65px);
   background: #1e293b;
   padding: 25px 15px;
@@ -23,8 +24,10 @@
   text-decoration: none;
   padding: 12px;
   border-radius: 6px;
+  cursor: pointer;
 }
 
+.sidebar a.active,
 .sidebar a:hover {
   background: #334155;
 }
