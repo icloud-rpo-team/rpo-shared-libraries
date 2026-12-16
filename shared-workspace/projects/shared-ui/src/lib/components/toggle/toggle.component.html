@@ -1,0 +1,22 @@
+<div class="toggle-container">
+  <span class="toggle-label" *ngIf="label">
+    {{ label }}
+  </span>
+
+  <button
+    type="button"
+    class="toggle-switch"
+    [class.active]="checked"
+    [class.disabled]="disabled"
+    [attr.aria-checked]="checked"
+    [disabled]="disabled"
+    role="switch"
+    (click)="onToggle()"
+  >
+    <span class="toggle-slider"></span>
+  </button>
+
+  <span class="toggle-status">
+    {{ checked ? 'ON' : 'OFF' }}
+  </span>
+</div>
