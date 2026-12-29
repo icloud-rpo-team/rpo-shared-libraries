@@ -1,2 +1,3 @@
 Shared library updated - Demo change
 hii m2nxt
+hii BFW-m2nxt
